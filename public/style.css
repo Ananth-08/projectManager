@@ -1,0 +1,112 @@
+/* animated gradient background */
+body.login-body{
+ height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-family:Segoe UI;
+ color:white;
+ overflow:hidden;
+ background:linear-gradient(-45deg,#020617,#0f172a,#020617,#020617);
+ background-size:400% 400%;
+ animation:bgmove 10s infinite linear;
+}
+
+@keyframes bgmove{
+ 0%{background-position:0% 50%;}
+ 50%{background-position:100% 50%;}
+ 100%{background-position:0% 50%;}
+}
+
+/* glass container */
+.login-container{
+ position:relative;
+ background:rgba(255,255,255,0.05);
+ backdrop-filter: blur(25px);
+ padding:45px;
+ border-radius:18px;
+ width:340px;
+ text-align:center;
+ box-shadow:0 0 60px rgba(0,0,0,0.7);
+ animation:pop 0.6s ease;
+}
+
+@keyframes pop{
+ from{transform:scale(0.8);opacity:0}
+ to{transform:scale(1);opacity:1}
+}
+
+/* logo */
+.logo{
+ font-size:26px;
+ margin-bottom:5px;
+ background:linear-gradient(90deg,#00f7ff,#0077ff);
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+ font-size:13px;
+ color:#9ca3af;
+ margin-bottom:20px;
+}
+
+/* inputs */
+.login-container input{
+ width:100%;
+ padding:13px;
+ margin-top:15px;
+ background:#020617;
+ border:1px solid #1f2937;
+ border-radius:10px;
+ color:white;
+ outline:none;
+ transition:0.3s;
+}
+
+.login-container input:focus{
+ border:1px solid #00f7ff;
+ box-shadow:0 0 10px #00f7ff33;
+}
+
+/* login button */
+.login-btn{
+ width:100%;
+ padding:13px;
+ margin-top:22px;
+ background:linear-gradient(90deg,#00f7ff,#0077ff);
+ border:none;
+ border-radius:10px;
+ color:white;
+ font-weight:bold;
+ font-size:15px;
+ cursor:pointer;
+ transition:0.3s;
+}
+
+.login-btn:hover{
+ transform:scale(1.06);
+ box-shadow:0 0 25px #00f7ff;
+}
+
+/* link */
+.switch-text{
+ margin-top:18px;
+ font-size:14px;
+ color:#9ca3af;
+}
+
+.switch-text a{
+ color:#00f7ff;
+ text-decoration:none;
+ font-weight:bold;
+}
+.switch-text a:hover{
+ text-decoration:underline;
+}
+.error-text{
+ color:#ff4d4d;
+ font-size:13px;
+ margin-top:8px;
+ height:18px;
+}

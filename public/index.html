@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <title>DevProject Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body class="login-body">
+
+<div class="bg-animation"></div>
+
+<div class="login-container">
+  <img src="images/logo.png" style="width: 200px;">
+  <h1 class="logo">DevProject Manager</h1>
+
+  <input type="text" id="loginUser" placeholder="Username">
+  <input type="password" id="loginPass" placeholder="Password">
+  <p id="loginError" class="error-text"></p>
+
+
+  <button onclick="login()" class="login-btn">Login</button>
+
+  <p class="switch-text">
+    Don't have an account?
+    <a href="register.html">Create Account</a>
+  </p>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+
+</html>

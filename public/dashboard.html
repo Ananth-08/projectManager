@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dev Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<header>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <img src="images/logo.png" width="45">
+    <h1>DevProject Manager</h1>
+  </div>
+  <div>
+    <button class="addBtn" onclick="openAdd()">+ Add Project</button>
+    <button class="logoutBtn" onclick="logout()">Logout</button>
+
+  </div>
+</header>
+
+<div class="container">
+  <h2>My Projects</h2>
+  <div id="projectGrid" class="grid"></div>
+</div>
+
+<!-- ADD PROJECT MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Add Project</h2>
+
+    <input type="text" id="title" placeholder="Project name">
+    <input type="text" id="desc" placeholder="Description">
+    <input type="text" id="tech" placeholder="Tech stack (React, Node)">
+    <input type="text" id="github" placeholder="GitHub repo link">
+    <input type="text" id="live" placeholder="Live link">
+    <input type="file" id="file">
+
+
+    <button onclick="addProject()">Save Project</button>
+    <button onclick="closeAdd()">Cancel</button>
+  </div>
+</div>
+
+<!-- EDIT MODAL -->
+<div id="editModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Edit Project</h2>
+
+    <input type="hidden" id="editId">
+    <input type="text" id="editTitle">
+    <input type="text" id="editDesc">
+    <input type="text" id="editTech">
+    <input type="text" id="editGithub">
+    <input type="text" id="editLive">
+
+    <select id="editStatus">
+      <option value="Ongoing">Ongoing</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <button onclick="saveEdit()">Save Changes</button>
+    <button onclick="closeEdit()">Cancel</button>
+  </div>
+</div>
+
+
+<script src="dashboard.js"></script>
+</body>
+</html>
